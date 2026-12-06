@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "324452912381",
+    "project_id": "gameradar-788ae",
+    "storage_bucket": "gameradar-788ae.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:324452912381:android:f16cfc3598a7aef3594294",
+        "android_client_info": {
+          "package_name": "com.gameradar.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5AiVDRJtJPSenqjxgk6uQGi4agw3Exx4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

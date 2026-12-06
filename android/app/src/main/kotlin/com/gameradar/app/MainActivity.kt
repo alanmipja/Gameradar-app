@@ -1,4 +1,4 @@
-package com.example.gameradar_app
+package com.gameradar.app
 
 import io.flutter.embedding.android.FlutterActivity
 
